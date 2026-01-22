@@ -15,7 +15,7 @@ public class Purchase {
         this.totalAmount = totalAmount;
     }
 
-    // Getters & Setters
+    
     public String getPurchaseId() { return purchaseId; }
     public String getCustomerId() { return customerId; }
     public String getMedicineId() { return medicineId; }

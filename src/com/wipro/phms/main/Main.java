@@ -8,12 +8,12 @@ import com.wipro.phms.util.*;
 
 public class Main {
     public static void main(String[] args) {
-        // Initialize customers
+        
         ArrayList<Customer> customers = new ArrayList<>();
-        customers.add(new Customer("C001", "Ravi Kumar", "9876543210"));
-        customers.add(new Customer("C002", "Priya Nair", "9123456780"));
+        customers.add(new Customer("C001", "Bhanu", "9876543210"));
+        customers.add(new Customer("C002", "Feaner", "9123456780"));
 
-        // Initialize medicines
+        
         ArrayList<Medicine> medicines = new ArrayList<>();
         medicines.add(new Medicine("M101", "Paracetamol 650mg", 25.0, 50, "2025-12-30", false));
         medicines.add(new Medicine("M102", "Amoxicillin 500mg", 120.0, 20, "2024-05-20", true));
@@ -33,7 +33,7 @@ public class Main {
             System.out.println("4. Exit");
             System.out.print("Enter choice: ");
             choice = sc.nextInt();
-            sc.nextLine(); // consume newline
+            sc.nextLine(); 
 
             switch (choice) {
                 case 1:

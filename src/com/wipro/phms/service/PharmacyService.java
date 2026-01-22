@@ -37,22 +37,22 @@ public class PharmacyService {
     }
 
     public Purchase createPurchase(String customerId, String medicineId, int qty) throws Exception {
-        // Validate customer
+        
         validateCustomer(customerId);
 
-        // Validate medicine
+      
         Medicine m = validateMedicine(medicineId, qty);
 
-        // Update stock
+        
         m.setQuantityAvailable(m.getQuantityAvailable() - qty);
 
-        // Calculate total
+     
         double total = m.getPrice() * qty;
 
-        // Generate purchase ID
+     
         String purchaseId = "P" + (purchases.size() + 1);
 
-        // Create purchase object
+        
         Purchase p = new Purchase(purchaseId, customerId, medicineId, qty, total);
         purchases.add(p);
         return p;

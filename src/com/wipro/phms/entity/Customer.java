@@ -11,7 +11,7 @@ public class Customer {
         this.contactNumber = contact;
     }
 
-    // Getters & Setters
+   
     public String getCustomerId() { return customerId; }
     public String getCustomerName() { return customerName; }
     public String getContactNumber() { return contactNumber; }

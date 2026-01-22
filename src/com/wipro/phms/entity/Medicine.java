@@ -17,7 +17,7 @@ public class Medicine {
         this.prescriptionRequired = prescriptionRequired;
     }
 
-    // Getters & Setters
+    
     public String getMedicineId() { return medicineId; }
     public String getName() { return name; }
     public double getPrice() { return price; }
